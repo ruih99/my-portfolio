@@ -5,31 +5,28 @@
     "comingSoon": "準備中"
   },
   "items": {
-    "tokuneko": {
-      "company": "トクネコ株式会社",
-      "position": "バックエンドエンジニア（業務委託）",
+    "freelance": {
+      "company": "フリーランス",
+      "position": "フルスタックエンジニア",
       "period": {
         "start": "2025-07",
         "end": "present"
       },
-      "technologies": ["Rails", "PostgreSQL", "HTML(Haml)", "JavaScript"]
-    },
-    "betterbound": {
-      "company": "株式会社Betterbound",
-      "position": "フルスタックエンジニア（業務委託）",
-      "period": {
-        "start": "2023-08",
-        "end": "present"
-      },
       "technologies": [
+        "Rails",
         "TypeScript",
+        "JavaScript",
         "Next.js",
-        "Tailwind CSS",
+        "Dart",
+        "Flutter",
         "Supabase",
-        "Fauna",
         "PostgreSQL",
+        "AWS",
+        "GCP",
+        "Docker",
+        "HTML(Haml)",
         "CSS",
-        "JavaScript"
+        "Tailwind CSS"
       ]
     },
     "famitra": {

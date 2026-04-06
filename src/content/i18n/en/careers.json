@@ -5,31 +5,28 @@
     "comingSoon": "Coming soon"
   },
   "items": {
-    "tokuneko": {
-      "company": "Tokuneko Inc.",
-      "position": "Backend Engineer (Contract)",
+    "freelance": {
+      "company": "Freelance",
+      "position": "Full-Stack Engineer",
       "period": {
         "start": "2025-07",
         "end": "present"
       },
-      "technologies": ["Rails", "PostgreSQL", "HTML(Haml)", "JavaScript"]
-    },
-    "betterbound": {
-      "company": "Betterbound Inc.",
-      "position": "Full-Stack Engineer (Contract)",
-      "period": {
-        "start": "2023-08",
-        "end": "present"
-      },
       "technologies": [
+        "Rails",
         "TypeScript",
+        "JavaScript",
         "Next.js",
-        "Tailwind CSS",
+        "Dart",
+        "Flutter",
         "Supabase",
-        "Fauna",
         "PostgreSQL",
+        "AWS",
+        "GCP",
+        "Docker",
+        "HTML(Haml)",
         "CSS",
-        "JavaScript"
+        "Tailwind CSS"
       ]
     },
     "famitra": {
